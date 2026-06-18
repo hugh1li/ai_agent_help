@@ -22,7 +22,9 @@ Choose the closest option:
 7. Review CI/CD, build, release, or deployment workflow
 8. Explore an idea / brainstorm
 9. Summarize this thread into a Markdown memory file
-10. I am not sure - help me choose
+10. Analyze a codebase and produce findings or a report
+11. Write or draft a paper with AI assistance
+12. I am not sure - help me choose
 
 Reply with a number or a short description.
 ```
@@ -48,4 +50,6 @@ After the user selects an option:
 - Option 7 → `workflows/review/cicd_review.md`.
 - Option 8 → `workflows/ideation/README.md`.
 - Option 9 → `workflows/thread_summary/README.md`.
-- Option 10 → ask 2-3 classification questions, then recommend a workflow.
+- Option 10 → `workflows/code_analysis/README.md`.
+- Option 11 → `workflows/paper_writing/README.md`.
+- Option 12 → ask 2-3 classification questions, then recommend a workflow.

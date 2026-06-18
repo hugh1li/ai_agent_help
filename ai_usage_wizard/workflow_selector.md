@@ -40,6 +40,14 @@ Use `workflows/ideation/README.md` when exploring ideas, brainstorming, comparin
 
 Use `workflows/thread_summary/README.md` when creating durable Markdown memory from a thread.
 
+### Code Analysis
+
+Use `workflows/code_analysis/README.md` when reading a codebase to produce findings, a report, or input for a paper — without making changes.
+
+### Paper Writing
+
+Use `workflows/paper_writing/README.md` when drafting, structuring, or revising an academic or technical paper with AI assistance.
+
 ## If Unsure
 
 Ask:

@@ -195,6 +195,8 @@ The wizard currently supports:
 - CI/CD, build, release, or deployment review
 - ideation or brainstorming
 - thread summary and Markdown memory capture
+- code analysis and findings reporting
+- paper writing and academic drafting assistance
 
 Each workflow defines the expected phases, questions, stop conditions, and validation expectations for that kind of work.
 
